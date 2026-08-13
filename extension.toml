@@ -1,0 +1,14 @@
+id = "flutter"
+name = "Flutter"
+version = "0.1.0"
+schema_version = 1
+authors = ["Flutter Zed contributors"]
+description = "Flutter development helpers for Zed: Dart snippets, runnable Flutter commands and a debug locator that powers breakpoint debugging through the Dart extension."
+repository = "https://github.com/your-name/flutter-zed"
+
+snippets = ["./snippets/dart.json"]
+
+# Locator de debug: convierte tareas de Flutter (`flutter run`, `flutter test`)
+# en escenarios de depuración para el adaptador "Dart" de la extensión Dart.
+# Ver `src/lib.rs` para la implementación.
+[debug_locators.flutter]

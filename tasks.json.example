@@ -1,0 +1,51 @@
+[
+  {
+    "label": "Flutter: run",
+    "command": "flutter",
+    "args": ["run"],
+    "tags": ["dart"],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "use_new_terminal": true,
+    "allow_concurrent_runs": false
+  },
+  {
+    "label": "Flutter: run · Chrome",
+    "command": "flutter",
+    "args": ["run", "-d", "chrome"],
+    "tags": ["dart"],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "use_new_terminal": true,
+    "allow_concurrent_runs": false
+  },
+  {
+    "label": "Flutter: run · iPhone 15",
+    "command": "flutter",
+    "args": ["run", "-d", "00008101-000155162110801E"],
+    "tags": ["dart"],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "use_new_terminal": true,
+    "allow_concurrent_runs": false
+  },
+  {
+    "label": "Flutter: test",
+    "command": "flutter",
+    "args": ["test"],
+    "tags": ["dart"],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "use_new_terminal": true
+  },
+  {
+    "label": "Flutter: analyze",
+    "command": "flutter",
+    "args": ["analyze"],
+    "tags": ["dart"],
+    "cwd": "$ZED_WORKTREE_ROOT"
+  },
+  {
+    "label": "Flutter: pub get",
+    "command": "flutter",
+    "args": ["pub", "get"],
+    "tags": ["dart"],
+    "cwd": "$ZED_WORKTREE_ROOT"
+  }
+]

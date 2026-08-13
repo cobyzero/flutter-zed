@@ -1,0 +1,72 @@
+{
+  "StatelessWidget": {
+    "prefix": "stless",
+    "body": [
+      "class ${1:WidgetName} extends StatelessWidget {",
+      "  const ${1:WidgetName}({super.key});",
+      "",
+      "  @override",
+      "  Widget build(BuildContext context) {",
+      "    return ${2:Container}();",
+      "  }",
+      "}"
+    ],
+    "description": "Create a StatelessWidget"
+  },
+  "StatefulWidget": {
+    "prefix": "stful",
+    "body": [
+      "class ${1:WidgetName} extends StatefulWidget {",
+      "  const ${1:WidgetName}({super.key});",
+      "",
+      "  @override",
+      "  State<${1:WidgetName}> createState() => _${1:WidgetName}State();",
+      "}",
+      "",
+      "class _${1:WidgetName}State extends State<${1:WidgetName}> {",
+      "  @override",
+      "  Widget build(BuildContext context) {",
+      "    return ${2:Container}();",
+      "  }",
+      "}"
+    ],
+    "description": "Create a StatefulWidget"
+  },
+  "BuildContext": {
+    "prefix": "bctx",
+    "body": ["BuildContext ${1:context}"],
+    "description": "Declare a BuildContext"
+  },
+  "FutureBuilder": {
+    "prefix": "futurebuilder",
+    "body": [
+      "FutureBuilder<${1:Type}>(",
+      "  future: ${2:future},",
+      "  builder: (context, snapshot) {",
+      "    if (snapshot.connectionState == ConnectionState.waiting) {",
+      "      return const ${3:CircularProgressIndicator}();",
+      "    }",
+      "    if (snapshot.hasError) return Text('Error: ${snapshot.error}');",
+      "    return ${4:Text}('${snapshot.data}');",
+      "  },",
+      ")"
+    ],
+    "description": "Create a FutureBuilder"
+  },
+  "MaterialApp": {
+    "prefix": "materialapp",
+    "body": [
+      "MaterialApp(",
+      "  title: '${1:App title}',",
+      "  theme: ThemeData(\n    colorScheme: ColorScheme.fromSeed(seedColor: ${2:Colors.blue}),\n  ),",
+      "  home: const ${3:HomePage}(),",
+      ")"
+    ],
+    "description": "Create a MaterialApp"
+  },
+  "Route": {
+    "prefix": "route",
+    "body": ["Navigator.of(context).push(\n  MaterialPageRoute(builder: (_) => const ${1:Page}()),\n);"],
+    "description": "Push a Material route"
+  }
+}

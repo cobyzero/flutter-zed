@@ -1,0 +1,58 @@
+[
+  {
+    "label": "Flutter: Debug",
+    "adapter": "Dart",
+    "type": "flutter",
+    "request": "launch",
+    "program": "$ZED_WORKTREE_ROOT/lib/main.dart",
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "flutterMode": "debug",
+    "deviceId": "emulator-5554",
+    "stopOnEntry": false
+  },
+  {
+    "label": "Flutter: Debug Chrome",
+    "adapter": "Dart",
+    "type": "flutter",
+    "request": "launch",
+    "program": "$ZED_WORKTREE_ROOT/lib/main.dart",
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "flutterMode": "debug",
+    "deviceId": "chrome",
+    "stopOnEntry": false
+  },
+  {
+    "label": "Flutter: Debug iPhone",
+    "adapter": "Dart",
+    "type": "flutter",
+    "request": "launch",
+    "program": "$ZED_WORKTREE_ROOT/lib/main.dart",
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "flutterMode": "debug",
+    "deviceId": "00008101-000155162110801E",
+    "stopOnEntry": false
+  },
+  {
+    "label": "Flutter: Debug macOS",
+    "adapter": "Dart",
+    "type": "flutter",
+    "request": "launch",
+    "program": "$ZED_WORKTREE_ROOT/lib/main.dart",
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "flutterMode": "debug",
+    "deviceId": "macos",
+    "stopOnEntry": false
+  },
+  {
+    "label": "Flutter: Debug con FVM",
+    "adapter": "Dart",
+    "type": "flutter",
+    "request": "launch",
+    "program": "$ZED_WORKTREE_ROOT/lib/main.dart",
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "useFvm": true,
+    "flutterMode": "debug",
+    "deviceId": "emulator-5554",
+    "stopOnEntry": false
+  }
+]
